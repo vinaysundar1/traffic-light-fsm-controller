@@ -42,7 +42,7 @@ The controller remains in its default state with the main road green and cross r
 
 ### State Diagram
 
-![Traffic Light FSM State Diagram](docs/state-diagram.png)
+![Traffic Light FSM State Diagram](docs/statediagram1.png)
 
 The FSM uses two state bits, Q1 and Q0, to represent four operating states.
 
