@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/11e11fdd-4c65-47f2-b7e5-a7ad609f02c3
 
 [▶ Watch Traffic Light Demonstration](media/IMG_3878.mp4)
 
-Demonstration of the circuit controlling individual LEDs on a breadboard. This provides a closer view of the physical hardware implementation and traffic light sequencing.
+Demonstration of the circuit controlling individual LEDs on a breadboard. 
 
 ## System Overview
 
@@ -46,7 +46,7 @@ The controller remains in its default state with the main road green and cross r
 
 ### State Diagram
 
-![Traffic Light FSM State Diagram](docs/state-diagram.png)
+![Traffic Light FSM State Diagram](docs/state-diagram.pdf)
 
 The FSM uses two state bits, Q1 and Q0, to represent four operating states.
 
@@ -169,7 +169,7 @@ The normally open pedestrian button is used to initiate the state sequence.
 
 ## Circuit Schematic
 
-![Traffic Light Controller Schematic](docs/traffic-light-schematic.png)
+![Traffic Light Controller Schematic](docs/Traffic_Light_FSM_Controller.svg)
 
 The schematic was recreated in KiCad to document the complete hardware design, including the LM555 clock generator, flip-flop state storage, combinational logic, and traffic light connector.
 
