@@ -10,8 +10,6 @@ The controller is built entirely using **74LS-series TTL logic ICs without a mic
 
 https://github.com/user-attachments/assets/17294dea-c546-4f69-89ff-d0156cb15502
 
-[▶ Watch Breadboard LED Demonstration](media/IMG_5563.mp4)
-
 
 Demonstration of the completed controller operating a physical traffic light module. The circuit controls the main road and cross road signals through a 10-pin interface.
 
@@ -19,8 +17,6 @@ Demonstration of the completed controller operating a physical traffic light mod
 
 
 https://github.com/user-attachments/assets/11e11fdd-4c65-47f2-b7e5-a7ad609f02c3
-
-[▶ Watch Traffic Light Demonstration](media/IMG_3878.mp4)
 
 Demonstration of the circuit controlling individual LEDs on a breadboard. 
 
@@ -46,7 +42,7 @@ The controller remains in its default state with the main road green and cross r
 
 ### State Diagram
 
-![Traffic Light FSM State Diagram](docs/state-diagram.pdf)
+![Traffic Light FSM State Diagram](docs/state-diagram.png)
 
 The FSM uses two state bits, Q1 and Q0, to represent four operating states.
 
