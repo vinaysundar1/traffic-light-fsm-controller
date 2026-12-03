@@ -16,6 +16,7 @@ Demonstration of the completed controller operating a physical traffic light mod
 ### 2. Breadboard LED Demonstration
 
 
+https://github.com/user-attachments/assets/11e11fdd-4c65-47f2-b7e5-a7ad609f02c3
 [▶ Watch Breadboard LED Demonstration](media/IMG_3878.mp4)
 
 Demonstration of the circuit controlling individual LEDs on a breadboard. This provides a closer view of the physical hardware implementation and traffic light sequencing.
